@@ -33,7 +33,7 @@ python calculator.py
 
 ## 🎨 Interface
 
-Screenshot coming soon.
+![Pastel Calculator](calculator.png)
 
 ## 📚 What I Learned
 
